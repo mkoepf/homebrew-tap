@@ -5,21 +5,21 @@
 class Cccc < Formula
   desc "CLI tool for cleaning up Claude Code configuration"
   homepage "https://github.com/mkoepf/claude-code-config-cleaner"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mkoepf/claude-code-config-cleaner/releases/download/v0.2.0/cccc_0.2.0_darwin_amd64.tar.gz"
-      sha256 "a92c91e17b62b5ae23d8c1e49c16de6406d79c29ae8478db4609dc9f845842a6"
+      url "https://github.com/mkoepf/claude-code-config-cleaner/releases/download/v0.2.1/cccc_0.2.1_darwin_amd64.tar.gz"
+      sha256 "18b3c2af77c1a1578d709ed9a64e64228b86d3a3825ece78cd0c0b802916be03"
 
       def install
         bin.install "cccc"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mkoepf/claude-code-config-cleaner/releases/download/v0.2.0/cccc_0.2.0_darwin_arm64.tar.gz"
-      sha256 "b86592f8cd01a044ad819f4be031073afbf31cb4d9ff198283cb30fa6791af92"
+      url "https://github.com/mkoepf/claude-code-config-cleaner/releases/download/v0.2.1/cccc_0.2.1_darwin_arm64.tar.gz"
+      sha256 "2a794eb91852c2862d7a4ba0912c1038f7ad20a8c9e43c04858a56f0bfbf7b16"
 
       def install
         bin.install "cccc"
@@ -29,15 +29,15 @@ class Cccc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mkoepf/claude-code-config-cleaner/releases/download/v0.2.0/cccc_0.2.0_linux_amd64.tar.gz"
-      sha256 "af9628168ae558b008c61c199c82b04f274684e5cc3d5148a62657c343178ef7"
+      url "https://github.com/mkoepf/claude-code-config-cleaner/releases/download/v0.2.1/cccc_0.2.1_linux_amd64.tar.gz"
+      sha256 "f446d9bcada790608fe9ef85d722aab7493a94ad0f89d2293d9eb01c407da4f0"
       def install
         bin.install "cccc"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mkoepf/claude-code-config-cleaner/releases/download/v0.2.0/cccc_0.2.0_linux_arm64.tar.gz"
-      sha256 "0faef1341dfc98fb8736f81de0e05781fa50778afb57c15cbd556c739c6c4cec"
+      url "https://github.com/mkoepf/claude-code-config-cleaner/releases/download/v0.2.1/cccc_0.2.1_linux_arm64.tar.gz"
+      sha256 "453c1999d78a786169602e9c03c65f74882920bec67d49ed57c5aace9753e0bb"
       def install
         bin.install "cccc"
       end

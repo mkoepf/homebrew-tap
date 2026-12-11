@@ -5,21 +5,21 @@
 class Ghcrctl < Formula
   desc "CLI tool for managing GitHub Container Registry"
   homepage "https://github.com/mkoepf/ghcrctl"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mkoepf/ghcrctl/releases/download/v0.1.0/ghcrctl_0.1.0_darwin_amd64.tar.gz"
-      sha256 "9bdc6d9996cc61e6635c90050f8356a10a7d6939a42c7930e2525c866defa6f4"
+      url "https://github.com/mkoepf/ghcrctl/releases/download/v0.1.1/ghcrctl_0.1.1_darwin_amd64.tar.gz"
+      sha256 "8ee9d9768867687876d625c7f247466bbfd139b7e751ac54a2e257e20c68b9c7"
 
       def install
         bin.install "ghcrctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mkoepf/ghcrctl/releases/download/v0.1.0/ghcrctl_0.1.0_darwin_arm64.tar.gz"
-      sha256 "0d7af2770fbd8de5ce6b136d1d0ae17c42dbe862fcf80f139bfc6b8961b7ce01"
+      url "https://github.com/mkoepf/ghcrctl/releases/download/v0.1.1/ghcrctl_0.1.1_darwin_arm64.tar.gz"
+      sha256 "8d475714afe08075c61dd67a08541312b1039d4ed32a206351f321a14f09e310"
 
       def install
         bin.install "ghcrctl"
@@ -29,15 +29,15 @@ class Ghcrctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mkoepf/ghcrctl/releases/download/v0.1.0/ghcrctl_0.1.0_linux_amd64.tar.gz"
-      sha256 "d9fbbf517662d558035d3d44836431fdca24b4d0fbd669adaa96e98de7f99084"
+      url "https://github.com/mkoepf/ghcrctl/releases/download/v0.1.1/ghcrctl_0.1.1_linux_amd64.tar.gz"
+      sha256 "c487aa8f5fcb3b2b9e65b0a3e8f692b55c08164fbccdd51e7427d3ab79b0be12"
       def install
         bin.install "ghcrctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mkoepf/ghcrctl/releases/download/v0.1.0/ghcrctl_0.1.0_linux_arm64.tar.gz"
-      sha256 "ad5aee3be8cf13867c20252df181875c2db9a8b46355627c177f2dbe0bee2c96"
+      url "https://github.com/mkoepf/ghcrctl/releases/download/v0.1.1/ghcrctl_0.1.1_linux_arm64.tar.gz"
+      sha256 "799fa4fd1a9fe6687189c69554d0b2540858caef0f9354e4f86d82aee5606388"
       def install
         bin.install "ghcrctl"
       end

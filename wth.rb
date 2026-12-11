@@ -1,8 +1,8 @@
 class Wth < Formula
   desc "Worktree Helper - automates clean Git worktree workflows"
   homepage "https://github.com/mkoepf/worktree-helper"
-  url "https://github.com/mkoepf/worktree-helper/archive/refs/tags/v0.3.1.tar.gz"
-  sha256 "3f50bbaa2da2c9f1c1f6cb662366444170e7df44b2f1b0a1cca3c46a953ac0c2"
+  url "https://github.com/mkoepf/worktree-helper/archive/refs/tags/v0.3.2.tar.gz"
+  sha256 "bfe010655c2a33f8667b0db067bcc2e538be24c634d31f74fac4dd978c074125"
   license "MIT"
 
   def install
